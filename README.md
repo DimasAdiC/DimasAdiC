@@ -1,16 +1,22 @@
-## Hi there 👋
+![Dimas Adi C. — Design, Research, Build](./assets/dimas-field-notes.svg)
 
-<!--
-**DimasAdiC/DimasAdiC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Dimas Adi C.
 
-Here are some ideas to get you started:
+Independent game developer and multidisciplinary builder. I turn simple interactions, local information, and research into things people can play, use, or watch.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What it is |
+| :-- | :-- |
+| **[Play Lab ↗](https://dimasadicahya.itch.io/)** | 13 released browser games, including **Draw to Protect**, **Crowd Runner**, and **Pin Pull**. |
+| **[Sidorejo Kita ↗](https://sidorejokita.web.id/)** | A civic web project with village budgets, self-service letter resources, and field notes from Sidorejo, Blitar. |
+| **[NALAR ↗](https://www.youtube.com/channel/UCvYBFVuHLgbUmADpsby4aDw)** | Documentary storytelling about unusual real events and the evidence behind them. |
+| **[BelajarCrypto313 ↗](https://t.me/BelajarCrypto313)** | My Telegram channel on crypto learning. |
+
+## How I work
+
+**Design** the interaction people should notice first.  
+**Research** the details that change the story or the result.  
+**Build** a working version and make it easy to try.
+
+[Play something ↗](https://dimasadicahya.itch.io/) · [Explore public repositories ↗](https://github.com/DimasAdiC?tab=repositories)
