@@ -1,4 +1,4 @@
-![Dimas Adi C. — Design, Research, Build](./assets/dimas-field-notes.svg)
+<img src="./assets/dimas-portrait.png" alt="Ilustrasi profil: potret hitam-putih dengan lingkaran oranye" width="160" height="160" align="right" />
 
 # Dimas Adi C.
 
