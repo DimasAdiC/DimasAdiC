@@ -21,7 +21,6 @@ The Telegram project pages link to the channels and bots; their source code is n
 | Project | What it is |
 | :-- | :-- |
 | **[Play Lab ↗](https://dimasadicahya.itch.io/)** | 13 released browser games, including **Draw to Protect**, **Crowd Runner**, and **Pin Pull**. |
-| **[Sidorejo Kita ↗](https://sidorejokita.web.id/)** | A civic web project with village budgets, self-service letter resources, and field notes from Sidorejo, Blitar. |
 | **[NALAR ↗](https://www.youtube.com/channel/UCvYBFVuHLgbUmADpsby4aDw)** | Documentary storytelling about unusual real events and the evidence behind them. |
 | **[BelajarCrypto313 ↗](https://t.me/BelajarCrypto313)** | My Telegram channel on crypto learning. |
 
