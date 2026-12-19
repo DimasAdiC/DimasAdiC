@@ -8,6 +8,7 @@ Independent game developer and multidisciplinary builder. I turn simple interact
 
 | Project | What it is |
 | :-- | :-- |
+| **[diread. ↗](https://jadifaham.web.id/)** | An Indonesian chat assistant with AI reply drafts and Struk WA, which turns WhatsApp exports into a visual receipt with reply times and who starts conversations. |
 | **[Dimas Smart Rawr ↗](https://github.com/DimasAdiC/dimas-smart-rawr)** | A TradingView indicator written in Pine Script v6, with a chart screenshot in the repository. |
 | **[Manusia Lidi ↗](https://www.youtube.com/channel/UCvT9PRN22gqVvkcwG63DbEA/)** | Original 3D stick-figure comedy in Indonesian. |
 | **[Diskon Shopee ↗](https://github.com/DimasAdiC/diskon-shopee)** | A public guide to the Telegram channel for curated Shopee deals. |
