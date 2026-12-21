@@ -13,7 +13,6 @@ Independent game developer and multidisciplinary builder. I turn simple interact
 | **[Manusia Lidi ↗](https://www.youtube.com/channel/UCvT9PRN22gqVvkcwG63DbEA/)** | Original 3D stick-figure comedy in Indonesian. |
 | **[Diskon Shopee ↗](https://github.com/DimasAdiC/diskon-shopee)** | A public guide to the Telegram channel for curated Shopee deals. |
 | **[DiigitalStore Bot ↗](https://github.com/DimasAdiC/diigitalstore-bot)** | A public page linking to the DiigitalStore bot on Telegram. |
-| **[Polyhihuu Bot ↗](https://github.com/DimasAdiC/polyhihuu-bot)** | A public page linking to the Polyhihuu bot on Telegram. |
 
 The Telegram project pages link to the channels and bots; their source code is not published.
 
